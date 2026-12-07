@@ -1,17 +1,12 @@
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 minimal_mistakes_skin: "mint"
 locale: en-US
-title: TCUP Hub Data Science SIG
-logo: "/img/ESIIL_logo.png"
-repository: CU-ESIIL/TCUP-hub-data-science-sig
-github_username: cu-esiil
+title: "[Project name]"
+repository: gnuskathozi/project_thosa_group-ENGR101
 
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
-
-include:
-  - _template_session-notes.md
 
 defaults:
   - scope:
